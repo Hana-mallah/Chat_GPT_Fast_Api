@@ -41,7 +41,7 @@ RUN playwright install chromium
 COPY . .
 
 
-EXPOSE 7777
+EXPOSE ${PORT:-7777}
 
 
 CMD ["python", "main.py"]
